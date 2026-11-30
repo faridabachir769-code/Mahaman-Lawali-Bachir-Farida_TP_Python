@@ -1,0 +1,7 @@
+[project]
+name = "tp06-ventes"
+version = "0.1.0"
+description = "TP 6 - Analyse des ventes (TP note)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
