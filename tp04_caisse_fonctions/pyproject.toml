@@ -1,0 +1,7 @@
+[project]
+name = "tp04-caisse-fonctions"
+version = "0.1.0"
+description = "TP 4 - Caisse reorganisee en fonctions"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
