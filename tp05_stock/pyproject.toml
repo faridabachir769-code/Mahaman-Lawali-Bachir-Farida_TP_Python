@@ -1,0 +1,7 @@
+[project]
+name = "tp05-stock"
+version = "0.1.0"
+description = "TP 5 - Suivi du stock"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
