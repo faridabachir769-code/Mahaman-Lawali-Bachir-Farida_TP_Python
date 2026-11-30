@@ -16,11 +16,6 @@ Un TP = une branche
 | TP03 | Caisse | `tp03_caisse` |
 | TP04 | Caisse avec fonctions | `tp04_caisse_fonctions` |
 | TP05 | Gestion de stock | `tp05_stock` |
-
-### Groupe 2
-
-| TP | Thème | Branche / dossier |
-|----|-------|-------------------|
 | TP06 | Ventes | `tp06_ventes` |
 | TP07 | Groupe | `tp07_groupe` |
 | TP08 | Compte | `tp08_compte` |
