@@ -1,0 +1,14 @@
+[project]
+name = "tp09-ventes"
+version = "0.1.0"
+description = "TP 9 - Ventes : lecture CSV, calculs et rapports"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+ventes = "tp09_ventes.main:main"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
