@@ -1,0 +1,14 @@
+RAPPORT DES VENTES
+==================================
+Chiffre d'affaires par article
+  riz                    9 000 FCFA
+  sucre                  5 100 FCFA
+  lait                   4 000 FCFA
+  huile                  3 000 FCFA
+----------------------------------
+  Total général         21 100 FCFA
+
+Anomalies (3)
+  ligne 6 : quantité illisible : « trois »
+  ligne 9 : ligne incomplète
+  ligne 12 : quantité invalide : 0 n'est pas strictement positif
